@@ -1,0 +1,1 @@
+The Student Management System is a database-driven web application developed to streamline the process of managing student information in educational institutions. It eliminates the need for manual record-keeping by providing a digital platform for adding, viewing, and maintaining student dat
